@@ -1,0 +1,1 @@
+[[https://github.com/Audio-Injector/Ultra/blob/master/images/AI.ultra.base.soundcard.png|alt=Image of Audio Injector Ultra 2 base sound card]]
